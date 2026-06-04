@@ -21,7 +21,6 @@ public class Main {
         pilotos.add(piloto);
         Escuderia redBullRacing = new Escuderia("Redbull Raicin","Stall Halli",pilotos);
         redBullRacing.agregarPiloto(piloto2);
-        redBullRacing.eliminarPilotoPorNombre("Max");
         System.out.println(redBullRacing.toString());
 
     }
